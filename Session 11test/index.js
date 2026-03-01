@@ -1,9 +1,12 @@
 let students = [
-  { id: 1, name: "Nguyen Van An", age: 20, gpa: 8.5, status: "active" },
-  { id: 2, name: "Tran Thi Bich", age: 17, gpa: 7.2, status: "active" },
-  { id: 3, name: "Le Hoang Cuong", age: 22, gpa: 9.1, status: "inactive" },
-  { id: 4, name: "Pham Thi Dung", age: 19, gpa: 6.8, status: "active" },
+  { id: 1, name: "Do Minh Khang", age: 18, gpa: 7.9, status: "active" },
+  { id: 2, name: "Vo Ngoc Han", age: 21, gpa: 8.7, status: "active" },
+  { id: 3, name: "Bui Gia Bao", age: 17, gpa: 6.5, status: "inactive" },
+  { id: 4, name: "Dang Thu Trang", age: 20, gpa: 9.0, status: "active" },
+  { id: 5, name: "Phan Quang Huy", age: 19, gpa: 7.1, status: "active" },
+  { id: 6, name: "Hoang Yen Nhi", age: 18, gpa: 8.2, status: "inactive" },
 ];
+;
 
 let nextId = 5;
 
@@ -169,5 +172,6 @@ const main = () => {
     }
   }
 };
+
 
 main();
